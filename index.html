@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Modern Todo App</title>
+
+  <link rel="stylesheet" href="todo.css" />
+</head>
+
+<body>
+  <div class="welcome-screen" id="welcome-screen">
+    <div class="welcome-content">
+      <img src="images/logo.jpeg" alt="logo">
+      <h1>Daily Goal Planner</h1>
+
+      <p>Lets_Organise_Every_Task_to_get_better_result_</p>
+      <div class="loader"></div>
+    </div>
+  </div>
+
+  <div class="app">
+
+    <!-- HEADER -->
+    <header class="header">
+
+      <div class="profile">
+        <img src="images/avatar.jpg"
+             alt="user"
+             onerror="this.style.display='none'" />
+
+        <div>
+          <p class="greet">Hey User 👋</p>
+          <h2>
+            You have
+            <span id="task-count">0</span>
+            tasks today
+          </h2>
+        </div>
+      </div>
+
+      <button id="add-task-btn">+ Add Task</button>
+
+    </header>
+
+    <!-- SEARCH -->
+    <div class="search-bar">
+      <input
+        type="text"
+        id="search-input"
+        placeholder="Search tasks..."
+      />
+
+      <button class="filter-btn" id="settings-btn">⚙️</button>
+    </div>
+
+    <!-- FILTERS -->
+    <div class="filters">
+
+      <button class="filter active" data-filter="all">
+        All
+      </button>
+
+      <button class="filter" data-filter="active">
+        Active
+      </button>
+
+      <button class="filter" data-filter="done">
+        Done
+      </button>
+
+    </div>
+
+    <!-- TASK LIST -->
+    <div class="task-list" id="task-list">
+
+      <div class="empty-state" id="empty-state">
+        No tasks added yet ✨
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- MODAL -->
+  <div class="modal hidden" id="task-modal">
+
+    <div class="modal-content">
+
+      <h2>Add New Task</h2>
+
+      <input
+        type="text"
+        id="task-title"
+        placeholder="Task title"
+      />
+
+      <textarea
+        id="task-desc"
+        placeholder="Description"
+      ></textarea>
+
+      <input type="date" id="task-date" />
+
+      <input
+        type="text"
+        id="task-tags"
+        placeholder="Tags (comma separated)"
+      />
+
+      <div class="modal-actions">
+
+        <button type="button" id="save-task">
+          Save
+        </button>
+
+        <button type="button" id="close-modal">
+          Cancel
+        </button>
+
+      </div>
+
+    </div>
+<!-- SETTINGS MODAL -->
+
+
+
+  <script src="modern.js"></script>
+
+</body>
+</html>
